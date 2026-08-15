@@ -1,0 +1,11 @@
+# Large dataset files
+*.csv
+*.zip
+dataset/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
