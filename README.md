@@ -1,4 +1,6 @@
 # Consumer Financial Protection Bureau (CFPB) Consumer Complaint Data Analysis Using Python
+<img width="237" height="50" alt="logo_237x50 c7c2ba6c929f" src="https://github.com/user-attachments/assets/217e0d89-fcb1-4fcc-af6b-e5dc672b24e0" />
+
 
 ## 📌 Project Overview
 
